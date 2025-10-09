@@ -3,6 +3,7 @@ class UserManager:
         self.users = {}
     
     def add_user(self, username, email, age):
+        
         """Add a new user to the system."""
         if username in self.users:
             raise ValueError(f"User {username} already exists")
@@ -18,10 +19,12 @@ class UserManager:
         return True
     
     def get_user(self, username):
+        
         """Retrieve user information."""
         return self.users.get(username)
     
     def update_user_email(self, username, new_email):
+        
         """Update a user's email address."""
         if username not in self.users:
             raise ValueError(f"User {username} not found")
@@ -30,6 +33,7 @@ class UserManager:
         return True
     
     def deactivate_user(self, username):
+        
         """Deactivate a user account."""
         if username not in self.users:
             raise ValueError(f"User {username} not found")
@@ -38,6 +42,7 @@ class UserManager:
         return True
     
     def get_active_users(self):
+        
         """Return list of all active users."""
         return [username for username, data in self.users.items() 
                 if data['active']]
