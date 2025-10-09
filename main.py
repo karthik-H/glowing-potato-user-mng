@@ -2,6 +2,7 @@ from user_manager import UserManager
 from statistics import UserStatistics
 
 def main():
+    
     # Initialize the user manager
     manager = UserManager()
     stats = UserStatistics(manager)
