@@ -5,6 +5,7 @@ class UserStatistics:
         self.user_manager = user_manager
     
     def get_average_age(self):
+        
         """Calculate average age of all active users."""
         active_users = self.user_manager.get_active_users()
         
@@ -19,6 +20,7 @@ class UserStatistics:
         return total_age / len(active_users)
     
     def get_user_count_by_age_group(self):
+        
         """Return count of users in different age groups."""
         age_groups = {
             'youth': 0,      # 0-17
